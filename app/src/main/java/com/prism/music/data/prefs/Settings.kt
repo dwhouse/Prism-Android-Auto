@@ -866,8 +866,12 @@ enum class PlayedTap(val label: String) {
     NEW_SHUFFLE(tr(R.string.played_tap_new_shuffle)), KEEP_ORDER(tr(R.string.played_tap_keep_order)),
 }
 
-/** PR #400 (1.8.4): a long lyric line on the car's player stays on one line (as before), or wraps onto a second. */
-enum class CarLyricsLines(val label: String) { ONE_LINE(tr(R.string.car_lines_one)), WRAP_TWO(tr(R.string.car_lines_wrap_two)) }
+/** PR #400 (1.8.4): a long lyric line on the car's player stays on one line, wraps onto a second, or shows the next line underneath. */
+enum class CarLyricsLines(val label: String) {
+    ONE_LINE(tr(R.string.car_lines_one)),
+    WRAP_TWO(tr(R.string.car_lines_wrap_two)),
+    NEXT_LINE(tr(R.string.car_lines_next)),
+}
 
 /**
  * D55 (1.8.4): which pages have their picture across the whole width. Kept as two switches ([AppSettings.playlistHeroCover],

@@ -323,11 +323,17 @@ internal fun carLyricText(
     keepTitle: Boolean,
     lines: CarLyricsLines,
     translation: String? = null,
+    nextLine: String? = null,
 ): CarLyricText {
     val translated = translation?.trim()?.takeIf { it.isNotEmpty() && !it.equals(line.trim(), ignoreCase = true) }
+    val upcoming = nextLine?.trim()?.takeIf { it.isNotEmpty() }
     return when {
         keepTitle -> CarLyricText(songTitle, songArtist, null)
         translated != null -> CarLyricText(line, translated, translated)
+        lines == CarLyricsLines.NEXT_LINE -> {
+            val second = upcoming ?: "$songTitle · $songArtist"
+            CarLyricText(line, second, second)
+        }
         lines == CarLyricsLines.WRAP_TWO -> {
             val (first, second) = CarLyrics.splitLyric(line, "$songTitle · $songArtist")
             CarLyricText(first, second, second)
@@ -387,8 +393,8 @@ class CarLyrics(
     private var loadJob: Job? = null
     private var translateJob: Job? = null
     private var tickJob: Job? = null
-    /** What the car was last sent: the line, words sung, style, whether the song's own title was kept, and the translated line. */
-    private data class ShownKey(val index: Int, val sung: Int, val style: CarLyricsStyle, val keepTitle: Boolean, val translation: String?)
+    /** What the car was last sent: the line, words sung, style, whether the song's own title was kept, the translated line, and line mode. */
+    private data class ShownKey(val index: Int, val sung: Int, val style: CarLyricsStyle, val keepTitle: Boolean, val translation: String?, val lines: CarLyricsLines)
     private var shown: ShownKey? = null
     private var lastArtAt = 0L
 
@@ -485,10 +491,11 @@ class CarLyrics(
         val translatedLine = if (settings.lyrics.translate && settings.behavior.carTranslation) {
             translation?.translations?.getOrNull(idx)?.trim()?.takeIf { it.isNotEmpty() && !it.equals(line.text.trim(), ignoreCase = true) }
         } else null
-        val key = ShownKey(idx, sung, style, keepTitle, translatedLine)
+        val linesMode = settings.behavior.carLyricsLines
+        val key = ShownKey(idx, sung, style, keepTitle, translatedLine, linesMode)
         if (key == shown) return
         val now = System.currentTimeMillis()
-        val sameLine = shown?.index == idx && shown?.style == style && shown?.keepTitle == keepTitle && shown?.translation == translatedLine
+        val sameLine = shown?.index == idx && shown?.style == style && shown?.keepTitle == keepTitle && shown?.translation == translatedLine && shown?.lines == linesMode
         // Word steps are spaced out a little: each one sends a new picture to the car.
         if (sameLine && now - lastArtAt < 280) return
         val art = if (style == CarLyricsStyle.TEXT) null else withContext(Dispatchers.Default) {
@@ -497,7 +504,7 @@ class CarLyrics(
         if (songId != s.id) return
         lastArtAt = now
         shown = key
-        val text = carLyricText(line.text, s.title, s.artistText, keepTitle, settings.behavior.carLyricsLines, translatedLine)
+        val text = carLyricText(line.text, s.title, s.artistText, keepTitle, linesMode, translatedLine, next?.text)
         overlay.show(LyricsOverlayPlayer.Overlay(s.id, text.title, text.artist, art, text.subtitle))
     }
 

@@ -1415,7 +1415,7 @@
     <string name="customize_this_home">맞춤 설정 이 홈</string>
     <string name="split_light_gradient_rainbow_preset_sunset">스펙트럼 빛 그라데이션 무지개 프리셋 노을 바다 오로라 숲 불씨 캔디 네온 얼음 금 은 색맹 색각 이상 사용자 지정 내 색상 스타일 빛 색상</string>
     <string name="white_light_black_monochrome_neutral_grey">흰색 빛 검은색 흑백 무채색 회색 미니멀 단순 스타일</string>
-    <string name="smooth_or_bands">부드럽게 또는 띠</string>
+    <string name="smooth_or_bands">그라데이션 형태</string>
     <string name="stripes_hard_spectrum_split_light_rainbow">줄무늬 뚜렷한 스펙트럼 빛 무지개</string>
     <string name="accent_from">강조 색상 출처</string>
     <string name="song_cover_wallpaper_your_pick_now">곡 커버 배경화면 직접 선택 지금 재생 중 아트워크 다이내믹 material you 색상</string>
@@ -1513,7 +1513,7 @@
     <string name="back_skip">뒤로 건너뛰기 이전</string>
     <string name="next_button">다음 버튼</string>
     <string name="skip_forward">앞으로 건너뛰기 다음</string>
-    <string name="progress">진행 상황</string>
+    <string name="progress">재생 바</string>
     <string name="pages">페이지</string>
     <string name="spacing">간격</string>
     <string name="density_compact">밀도 촘촘하게</string>
@@ -1780,9 +1780,9 @@
     <string name="keep_the_song_title">곡 제목 유지</string>
     <string name="on_this_phone_too">이 휴대전화에도</string>
     <string name="lock_screen_notification">잠금 화면 알림</string>
-    <string name="covers_in_a_grid">커버를 그리드로</string>
+    <string name="covers_in_a_grid">커버 그리드 보기</string>
     <string name="android_auto_car_home_tiles_grid">안드로이드 오토 자동차 홈 타일 그리드 스포티파이 레이아웃 탭 android auto</string>
-    <string name="buttons_in_the_car">자동차의 버튼</string>
+    <string name="buttons_in_the_car">차량 화면 버튼</string>
     <string name="android_auto_car_buttons_shuffle_like">안드로이드 오토 자동차 버튼 셔플 좋아요 라디오 android auto</string>
     <string name="connections">연결</string>
     <string name="speakers_tvs_browser">스피커 및 TV</string>
@@ -3041,7 +3041,7 @@
     <string name="bold">굵게</string>
     <string name="wide">넓게</string>
     <string name="ink">단색</string>
-    <string name="the_light">나의 빛</string>
+    <string name="the_light">Prism 라이트</string>
     <string name="when_you_leave_prism">Prism을 나갈 때</string>
     <string name="only_with_its_button">버튼으로만</string>
     <string name="albums_playlists">앨범 및 재생목록</string>
@@ -3909,7 +3909,7 @@
     <string name="not_only_on_the_cover_around_the_controls_too">커버뿐 아니라 컨트롤 주변에서도</string>
     <string name="your_swipes_double_tap_and_long_press_work_below_the_title_too">스와이프, 두 번 탭, 길게 누르기가 제목 아래, 버튼과 바 주변 공간에서도 작동합니다. 버튼과 바는 원래의 탭을 유지합니다.</string>
     <string name="gestures_everywhere_keywords">제스처 스와이프 두 번 탭 길게 누르기 아래쪽 컨트롤 플레이어 전체</string>
-    <string name="playing_song_in_the_page_s_color">재생 중인 곡을 페이지 색으로</string>
+    <string name="playing_song_in_the_page_s_color">재생 중인 곡에 페이지 색상 적용</string>
     <string name="its_bars_and_title_take_the_album_s_color">막대와 제목이 페이지 색을 따릅니다</string>
     <string name="on_album_playlist_and_artist_pages_the_playing_song">앨범, 재생목록, 아티스트 페이지에서 재생 중인 곡의 막대와 제목이 내 빛 대신 페이지 이미지의 색으로 표시됩니다. 다른 곳은 그대로입니다.</string>
     <string name="playing_indicator_bars_now_playing_album_color">재생 중 표시 막대 이퀄라이저 앨범 재생목록 아티스트 페이지 색 커버</string>
@@ -3987,7 +3987,7 @@
     <string name="color_fills">색 채우기</string>
     <string name="light_sweeps">빛이 지나가기</string>
     <string name="a_light_sweeps_through_the_words">부르는 단어 위로 빛이 지나가요</string>
-    <string name="word_by_word_on_every_line">모든 줄을 단어별로</string>
+    <string name="word_by_word_on_every_line">모든 줄 단어별 싱크</string>
     <string name="lines_timed_as_a_whole_move_too">줄 단위로 싱크된 줄도 움직여요</string>
     <string name="word_by_word_on_every_line_info">어떤 가사는 단어가 아니라 줄 단위로 싱크돼 있어요. 켜면 노래방 화면이 줄을 채우듯 단어 길이에 맞춰 타이밍을 정해요. 끄면 그런 줄은 한 번에 밝아져요.</string>
     <string name="with_color_fills_white_fills_with_your_light">색 채우기에서 흰색을 고르면 단어가 내 빛으로 채워져요.</string>
@@ -4356,17 +4356,17 @@
     <string name="hist_paused_line">일시중지됨: %1$s</string>
     <string name="hist_paused_title">기록이 일시중지됐어요</string>
     <string name="hist_turn_on">다시 켜기</string>
-    <string name="hist_count_after">재생으로 세는 시점</string>
+    <string name="hist_count_after">재생 기록 집계 기준</string>
     <string name="hist_count_after_info">곡이 Replay, Rewind, 기록에 남으려면 얼마나 재생되어야 하는지 정해요. 더 짧은 재생은 빠지므로, 바로 건너뛴 곡은 세지 않아요. 따로 고르지 않으면 10초예요.</string>
     <string name="hist_count_keywords">기준 최소 초 건너뛰기 재생 횟수 집계 감상 기록</string>
     <string name="hist_count_any">바로</string>
     <string name="hist_count_seconds">%1$d초</string>
     <string name="hist_count_minutes">%1$d분</string>
-    <string name="hist_count_account">YouTube Music 기록에도 똑같이</string>
+    <string name="hist_count_account">YouTube Music 기록에도 동일 적용</string>
     <string name="hist_count_account_detail">끄면 곡이 시작될 때 YouTube Music에 알려요</string>
     <string name="hist_count_account_info">켜면 그만큼 재생된 뒤에만 YouTube Music 기록에 남아서 두 기록이 같아져요. 끄면 예전처럼 각 곡이 시작될 때 YouTube Music에 알려요.</string>
     <string name="hist_needs_account">먼저 YouTube Music에 로그인하세요</string>
-    <string name="replay_card_graph">카드의 막대</string>
+    <string name="replay_card_graph">카드 그래프 표시</string>
     <string name="replay_card_graph_info">물들임과 스펙트럼 막대 모양은 감상 기록을 막대로 그려요: 올해의 각 달마다, 또는 최근 12주나 14일의 하루하루마다 하나씩요.</string>
     <string name="replay_card_graph_keywords">그래프 차트 막대 일 주 월 최근</string>
     <string name="replay_graph_months">월</string>
@@ -4443,10 +4443,10 @@
     <string name="spot_likes_dry_run">켜면 여기서 %1$d곡, Spotify에서 %2$d곡에 좋아요가 표시돼요(양쪽에서 좋아요 표시한 곡은 세지 않아요). 이후의 좋아요는 알아서 따라가요.</string>
     <string name="spot_likes_turn_on">켜기</string>
     <string name="spot_connection">연결</string>
-    <string name="spot_disconnect_sub">액세스를 잊고, 모든 Spotify 작업과 읽은 내용을 멈춰요</string>
+    <string name="spot_disconnect_sub">연결 권한을 삭제하고 모든 Spotify 동기화를 중단해요</string>
     <string name="spot_disconnect_title">Spotify 연결을 해제할까요?</string>
     <string name="spot_disconnect_text">Prism이 액세스를 잊고 Spotify에 더 이상 묻지 않아요. 이미 Spotify (live)로 기록에 있는 재생은 내 기록 가져오기에서 삭제할 때까지 남아요.</string>
-    <string name="spot_forget_client_id">Client ID도 잊기</string>
+    <string name="spot_forget_client_id">Client ID도 삭제</string>
     <string name="spot_keep_playlists">재생목록을 Prism 재생목록으로 유지</string>
     <string name="spot_playlist_subtitle">Spotify · %1$s</string>
     <string name="spot_keywords">spotify 스포티파이 연결 로그인 web api 개발자 앱 client id 리디렉션 재생목록 좋아요 표시한 곡 좋아요 최근 재생 인기</string>
@@ -4463,7 +4463,7 @@
     <string name="imp_last_import">마지막 %1$s 가져오기: %2$s(%3$s)</string>
     <string name="imp_today">오늘</string>
     <string name="imp_request_fresh">새 다운로드 요청</string>
-    <string name="imp_remind">새 다운로드를 가져오라고 알려 주기</string>
+    <string name="imp_remind">새 기록 다운로드 알림</string>
     <string name="imp_remind_info">마지막 Spotify 또는 YouTube Music 가져오기 후 몇 달마다 조용한 알림 하나, 그 밖에는 아무것도 없어요. 가져온 적이 없으면 절대 알리지 않아요.</string>
     <string name="imp_remind_keywords">리마인더 알림 새 다운로드 다시 업데이트 반복 가져오기 spotify takeout</string>
     <string name="imp_remind_channel">새 다운로드 알림</string>
@@ -4816,7 +4816,7 @@
     <string name="glass_kinds_what_differs">반투명 유리: 바와 컨트롤 뒤를 부드럽게 흐립니다. 리퀴드 글래스: 뒤에 있는 것을 진짜 유리처럼 휘어 보여 줍니다. 보통은 뒤의 색을 퍼뜨려 어둡게 하고, 투명은 색을 그대로 둡니다. 어느 쪽이든 바 뒤의 글자는 읽을 수 없습니다. 유리 효과는 Android 12 이상에서 사용할 수 있으며, 그보다 낮으면 바가 단색으로 표시됩니다.</string>
     <string name="glass_blur">흐림</string>
     <string name="glass_blur_info">유리 뒤의 색이 얼마나 퍼질지 정합니다. 리퀴드 글래스에서는 아무리 높여도 글자 같은 작은 것이 희미한 윤곽으로 남고, 반투명 유리에서는 그것도 녹아 사라집니다. 100%가 Prism 기본값입니다. 그보다 높이면 처리가 무거워져 느린 휴대전화에서는 부담이 됩니다.</string>
-    <string name="glass_frost">서리</string>
+    <string name="glass_frost">반투명 강도</string>
     <string name="glass_frost_info">유리 위에 덮인 막의 두께를 정합니다. 낮추면 뒤가 더 비쳐 보이고, 높이면 라이트 모드에서는 더 뽀얗게, 다크 모드에서는 더 어둡게 되어 복잡한 이미지 위에서도 읽기 쉬워집니다. 100%가 Prism 기본값입니다. 자체 배경이 있는 탭 바(탭 및 미니 플레이어 → 내비게이션 바)는 그 배경을 그대로 유지합니다.</string>
     <string name="glass_needs_android_12">이 설정에는 Android 12부터 제공되는 흐림 효과가 필요합니다. 이 휴대전화에서는 바가 단색이라 흐림이나 서리 설정으로 바뀌는 것이 없습니다.</string>
     <string name="glass_on_more_of_the_screen">화면 곳곳에 유리 효과</string>
@@ -5004,7 +5004,7 @@
     <string name="cn_spot_access_taken_back">액세스가 취소됨 · 다시 연결</string>
     <string name="cn_spot_followed_short">팔로우 중인 %1$d개를 읽을 수 없어요</string>
     <string name="dd_files_on_your_phone">휴대전화의 파일</string>
-    <string name="dd_downloaded_for_you">나를 위해 다운로드됨</string>
+    <string name="dd_downloaded_for_you">맞춤 자동 다운로드</string>
     <string name="dd_sections_in_local_files">로컬 파일의 섹션</string>
     <string name="dd_sections_keywords">로컬 파일 섹션 탭 순서 노래 즐겨찾기 아티스트 앨범 최근 추가 편집 local files sections</string>
     <string name="dd_space_used">%1$s 사용 중</string>
@@ -5024,7 +5024,7 @@
     <string name="gb_work_not_lyrics">가사 말고 어디서나</string>
     <string name="gb_work_cover_and_lyrics">커버와 가사 아래에서</string>
     <string name="gb_gestures_work_info">스와이프, 두 번 탭, 길게 누르기가 작동하는 곳이에요. 어디서나: 버튼과 바 주변의 빈 공간, 열린 가사 아래의 컨트롤에서도 작동해요. 가사 말고 어디서나: 버튼과 바 주변에서 작동하지만 가사가 열려 있을 때는 작동하지 않아요. 버튼과 바는 각자의 탭을 그대로 받고, 가사 스크롤은 스크롤로만 동작해요. \"위로 스와이프해서 대기열 열기\"가 켜져 있으면 플레이어의 아래쪽 절반은 그 스와이프에 쓰여요.</string>
-    <string name="gb_row_swipes">곡 행을 스와이프해서 대기열에 추가</string>
+    <string name="gb_row_swipes">곡 항목을 스와이프해 대기열에 추가</string>
     <string name="gb_row_swipes_info">곡을 오른쪽으로 스와이프하면 다음에 재생하고, 왼쪽으로 스와이프하면 대기열에 추가해요.</string>
     <string name="gb_row_swipes_keywords">스와이프 곡 행 목록 다음에 재생 대기열에 추가 제스처 swipe play next add to queue gesture</string>
     <string name="gb_lyrics_in_notification">알림에 가사 표시</string>
@@ -5032,7 +5032,7 @@
     <string name="gb_lyrics_in_notification_keywords">잠금 화면 알림 워치 시계 가사 제목 줄 이 휴대전화에서도 lock screen notification watch lyrics</string>
     <string name="gb_value_double_tap">두 번 탭: %1$s</string>
     <string name="car_style_info">지금 부르는 줄이 자동차에서 어떻게 보이는지 정해요. 알림의 가사 모양도 이 설정을 따라요. 노래방과 줄별은 \'제목만\'을 선택하지 않으면 그 줄을 곡 제목으로도 보여 줘요.</string>
-    <string name="car_long_lines">긴 줄</string>
+    <string name="car_long_lines">긴 가사 줄바꿈</string>
     <string name="car_long_lines_info">자동차 화면 제목에 비해 너무 긴 가사는 곡 이름 대신 두 번째 줄로 이어져요.</string>
     <string name="car_long_lines_keywords">android auto 자동차 가사 긴 줄 줄바꿈 두 줄 제목 부제목 car lyrics long line wrap</string>
     <string name="car_needs_lyrics">먼저 자동차에서 가사 보기 또는 알림에 가사 표시를 켜세요</string>
@@ -5078,7 +5078,7 @@
     <string name="ls_pick_your_colors_first">먼저 배경으로 내 색상을 선택하세요</string>
     <string name="ls_offset_keywords">타이밍 싱크 지연 오프셋 늦음 빠름 bluetooth 스피커 헤드폰 랙 timing sync delay offset lag</string>
     <string name="ls_source_order">소스 순서</string>
-    <string name="ls_offset">가사 빠르게 / 늦게</string>
+    <string name="ls_offset">가사 싱크 조절</string>
     <string name="ls_offset_earlier">%1$dms 빠르게</string>
     <string name="ls_offset_later">%1$dms 늦게</string>
     <string name="ls_offset_none">원래 타이밍</string>
@@ -5166,7 +5166,7 @@
     <string name="status_bar_hidden_on_the_player">플레이어에서 숨김</string>
     <string name="status_bar_hidden_everywhere">어디서나 숨김</string>
     <string name="mini_player_buttons">미니 플레이어 버튼</string>
-    <string name="mini_player_progress_color_row">미니 플레이어 진행 색상</string>
+    <string name="mini_player_progress_color_row">미니 플레이어 재생 바 색상</string>
     <string name="mini_player_joined_needs">먼저 플로팅 내비게이션 바를 선택하세요</string>
     <string name="mini_player_progress_needs">먼저 미니 플레이어 진행 상황에서 선 또는 채우기를 선택하세요</string>
     <string name="mini_player_fill_needs">먼저 미니 플레이어 진행 상황에서 채우기를 선택하세요</string>
@@ -5707,14 +5707,14 @@
     <string name="tap_song_info">그 곡부터 목록 재생: 목록이 대기열을 대체해요. 바로 재생, 대기열 유지: 곡이 바로 재생되고 예정된 곡은 그 뒤로 이어져요.</string>
     <string name="tap_song_keywords">tap click song list album playlist replace queue keep 탭 누르기 곡 목록 앨범 재생목록 대체 대기열 유지</string>
     <!-- 1.8.8.5 what Performance mode pauses -->
-    <string name="performance_mode_pauses">성능 모드가 멈추는 것</string>
+    <string name="performance_mode_pauses">성능 모드에서 끄는 효과</string>
     <string name="performance_mode_pauses_info">성능 모드가 켜져 있어도 계속 작동시키려면 항목의 체크를 해제하세요. 애니메이션, 페이지 뒤의 반투명 효과, 홈 상단 사진은 항상 멈춰요.</string>
     <string name="performance_mode_pauses_keywords">유지 잠금 화면 플레이어 canvas 배경 흐림 유리 비주얼라이저 일시정지</string>
     <string name="performance_part_lock_screen">잠금 화면 플레이어</string>
     <string name="performance_part_backgrounds">움직이는 배경</string>
     <string name="performance_part_glass">흐림과 유리</string>
     <!-- 1.8.8.5 Reddit fixes -->
-    <string name="hide_the_tab_line">탭 선 숨기기</string>
+    <string name="hide_the_tab_line">탭 구분선 숨기기</string>
     <string name="hide_the_tab_line_info">현재 탭에 표시되는 짧은 빛 선이에요. 숨기면 탭은 더 밝은 아이콘과 이름으로만 표시돼요.</string>
     <string name="hide_the_tab_line_keywords">탭 바 선 밑줄 표시 빛 표시선 현재 탭</string>
     <string name="hide_the_tab_line_needs">탭 아래에 이름이 있을 때만</string>
@@ -5730,7 +5730,7 @@
         <item quantity="other">새로운 항목이 없어요: 재생 %1$s회는 모두 Prism에서 재생한 것으로, 이미 집계되어 있어요.</item>
     </plurals>
     <!-- 1.8.8.5 car screen on -->
-    <string name="car_bluetooth_group">Bluetooth 자동차</string>
+    <string name="car_bluetooth_group">블루투스 차량</string>
     <string name="car_screen_on">자동차에서 화면 켜 두기</string>
     <string name="car_screen_on_info">Android Auto가 없는 자동차에서 Prism이 자동차의 Bluetooth로 재생하는 동안 화면을 켜 둬요. 자동차에 연결된 상태에서 한 번만 내 자동차로 표시해 주세요.</string>
     <string name="car_screen_on_keywords">화면 켜 두기 켜짐 유지 절전 bluetooth 블루투스 자동차 카오디오 android auto 없음 디스플레이</string>
@@ -5810,7 +5810,7 @@
     <string name="tonearm_shape">톤암 모양</string>
     <string name="tonearm_choice_info">턴테이블은 실제 레코드 플레이어처럼 암의 끝을 레코드 중심 쪽으로 구부립니다.</string>
     <string name="mini_player_cover_color">커버 색상으로 물들인 미니 플레이어</string>
-    <string name="tint_with_the_cover_color">커버 색상으로 물들이기</string>
+    <string name="tint_with_the_cover_color">커버 색상 적용</string>
     <string name="tint_with_the_cover_color_info">재생 중인 곡의 커버 색상이 미니 플레이어 전체에 채우기 강도만큼 적용됩니다. 진행 상황에 무엇을 표시하든 상관없습니다.</string>
     <string name="tint_with_the_cover_color_keywords">미니 플레이어 커버 색상 색 물들이기 배경 강조 앨범 앨범 아트</string>
     <string name="mini_player_fill_needs_cover">진행 상황을 채우기로 하거나, 먼저 커버 색상을 켜세요</string>
@@ -5965,7 +5965,7 @@
     <string name="lyrics_motion_speed">애니메이션 속도</string>
     <string name="lyrics_motion_speed_info">단어가 불릴 때 움직이는 속도예요. 1×는 곡의 타이밍과 같아요.</string>
     <string name="lyrics_motion_speed_keywords">애니메이션 속도 빠르게 느리게 흐름 노래방 animation speed</string>
-    <string name="car_translated_line">번역 줄</string>
+    <string name="car_translated_line">번역 가사 표시</string>
     <string name="car_translated_line_info">가사 번역이 켜져 있으면 Android Auto에서 원문 줄 아래에 번역한 가사를 보여 줘요.</string>
     <string name="car_translated_line_keywords">android auto 자동차 차량 번역 번역 가사 translation lyrics</string>
     <string name="car_needs_translation">먼저 \'자동차에서 가사 보기\'와 \'번역할 언어\'를 켜세요</string>
@@ -6072,7 +6072,7 @@
     <string name="playlist_length_days_hours">일 및 시간</string>
     <string name="playlist_length_hours_minutes">시간 및 분</string>
     <string name="car_folders">차량 폴더</string>
-    <string name="car_folders_info">Android Auto 홈 화면에 표시할 폴더를 선택한 순서대로 고릅니다. 적어도 하나는 선택된 채로 남습니다.</string>
+    <string name="car_folders_info">Android Auto 홈 화면에 표시할 폴더를 선택한 순서대로 골라요. 최소 하나는 선택된 상태로 유지돼요.</string>
     <string name="car_folders_keywords">android auto 차 폴더 홈 화면 탭 최근 라이브러리 맞춤</string>
     <string name="ls_tools">가사 도구</string>
     <string name="ls_tools_value">플레이어에서: ⋯ → 가사</string>
@@ -6112,7 +6112,7 @@
     <string name="device_sync_now">지금 동기화</string>
     <string name="device_sync_now_info">같은 Wi-Fi에 있을 때 플레이리스트, Look, Replay 등이 기기 사이를 양방향으로 오갑니다. 자동으로도 실행됩니다.</string>
     <string name="device_sync_failed">동기화하지 못했습니다: %1$s</string>
-    <string name="device_sync_forget">이 기기 지우기</string>
+    <string name="device_sync_forget">이 기기 연결 해제</string>
     <string name="device_sync_forget_detail">%1$s의 동기화가 중지됩니다. 로그인은 그대로입니다.</string>
     <string name="device_sync_pair">기기 페어링</string>
     <string name="device_sync_scan">컴퓨터에 표시된 QR 코드를 카메라로 스캔하세요</string>
@@ -6198,4 +6198,6 @@
     <string name="canvas_edge_cover">가장자리까지 Canvas</string>
     <string name="canvas_edge_cover_info">플레이어 맨 위에서 루프를 화면 가장자리까지 재생합니다. \'위쪽 가장자리까지\'와 같은 모습이며 커버 자체는 그대로입니다. 전체 화면이 아니라 커버 위 Canvas가 필요합니다.</string>
     <string name="canvas_edge_cover_keywords">canvas 가장자리까지 배너 위쪽 루프 커버 화면 가장자리</string>
+    <string name="car_lyrics_app_name" translatable="false">Prism 가사</string>
+    <string name="car_lines_next" translatable="false">현재 줄 + 다음 줄</string>
 </resources>

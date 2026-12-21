@@ -6367,4 +6367,6 @@
     <string name="canvas_edge_cover_keywords">canvas edge to edge banner top loop cover reach screen edges</string>
     <string name="soul_over_ai" translatable="false">Soul Over AI</string>
     <string name="cc_by_4_0" translatable="false">CC BY 4.0</string>
+    <string name="car_lyrics_app_name" translatable="false">Prism Lyrics</string>
+    <string name="car_lines_next" translatable="false">Current + next line</string>
 </resources>

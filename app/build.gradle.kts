@@ -293,6 +293,9 @@ dependencies {
     implementation("dev.chrisbanes.haze:haze-blur:2.0.1")
     implementation("dev.chrisbanes.haze:haze-glass:2.0.1")
 
+    // Android Auto Car App Library (Apache-2.0): full-screen / main-slot lyrics surface viewer.
+    implementation("androidx.car.app:app:1.7.0")
+
     testImplementation("junit:junit:4.13.2")
     // NewPipe's own JavaScript engine (shipped with it already), for testing the stream solver's scripts.
     testImplementation("org.mozilla:rhino:1.8.1")
